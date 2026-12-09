@@ -1,0 +1,368 @@
+.leaflet-control-attribution a[href*="leafletjs.com"],
+.leaflet-control-attribution span[aria-hidden="true"] {
+    display: none !important;
+}
+
+.location-page {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.location-page .location-name {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 0;
+    text-align: center;
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 4rem;
+    color: darkslateblue;
+}
+
+.general-info-and-photo {
+    height: 35vh;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    justify-content: space-evenly;
+    background-color: rgb(242, 249, 250);
+    padding: 10px;
+    border: 2px dashed skyblue;
+    border-radius: 10px;
+    margin: 25px 20px 25px 20px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.photo {
+    position: relative;
+    bottom: 45px;
+    margin: 0;
+    height: 45vh;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    max-width: 600px;
+    padding: 17px;
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06),
+        0 20px 25px -5px rgba(0, 0, 0, 0.15);
+    transform: rotate(2deg) scale(1.08);
+}
+
+.photo img {
+    width: 100%;
+    height: 0;
+    flex: 1;
+    object-fit: cover;
+    outline: 1px solid rgba(0, 0, 0, 0.101);
+    outline-offset: -1px;
+}
+
+.general-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.general-info p {
+    padding-left: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    margin: 0;
+    padding: 10px;
+}
+
+.general-info h2 {
+    font-family: "EB Garamond", serif;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 2.2rem;
+    margin: 5px;
+    color: darkslateblue;
+}
+
+.send-request-btn {
+    margin-top: 40px;
+    background-color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    min-width: 70px;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 17%, black 87%, transparent 100%);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+
+    transition: 0.5s;
+}
+
+.send-request-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}
+
+.location-description-and-map {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0 20px 0 20px;
+}
+
+.location-description-and-map .location-description-header,
+.comments .comments-header {
+    text-align: center;
+    font-family: "EB Garamond", serif;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 2rem;
+    margin: 5px;
+    color: darkslateblue;
+}
+
+.location-description-and-map .description-and-map-cont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+}
+
+.location-description-and-map .description-and-map-cont p {
+    padding-left: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    margin: 20px;
+    padding: 10px;
+}
+
+.map-wrapper {
+    align-self: center;
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.loading-cont,
+.not-found-cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.123);
+}
+
+.comments {
+    margin: 0 20px 0 20px;
+}
+
+.comments-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.comments .no-comments-msg {
+    padding-left: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.comment-cont {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    background-color: rgb(242, 249, 250);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.delete-comment-btn {
+    position: absolute;
+    top: 8px;
+    right: 4px;
+    border: none;
+    background-color: rgb(242, 249, 250);
+    cursor: pointer;
+    color: darkslateblue;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.delete-comment-btn:hover {
+    text-decoration: underline;
+}
+
+.user-photo-in-comment img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    padding-bottom: 4px;
+    border-bottom: 2px dashed skyblue;
+}
+
+.comment-content {
+    text-align: center;
+}
+
+.comments {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.leave-a-comment {
+    margin: 5px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(190, 224, 248);
+    border-radius: 10px;
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    padding: 10px;
+    width: 500px;
+}
+
+.leave-a-comment .leave-a-comment-msg {
+    font-size: 1.1rem;
+}
+
+.leave-a-comment #comment-input {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.426);
+    text-align: center;
+    width: 400px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+}
+
+.leave-a-comment #comment-input:focus {
+    outline: solid 2px skyblue;
+}
+
+.rating-input {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    gap: 4px;
+}
+
+.rating-input .star-rating {
+    display: none;
+}
+
+.rating-input .star-rating-label,
+.rating-input .star-rating-label-active {
+    font-size: 32px;
+    color: #ccc9c9;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.rating-input .star-rating-label:hover,
+.rating-input .star-rating-label:hover~.star-rating-label,
+.rating-input .star-rating-label-active {
+    color: #ffb400;
+}
+
+.add-comment-btn {
+    margin-top: 10px;
+    background-color: white;
+    border: none;
+    padding: 7px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.05rem;
+
+    transition: 0.5s;
+}
+
+.add-comment-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}
+
+.delete-location-btn {
+    position: fixed;
+    top: 88%;
+    left: 2%;
+    background-color: white;
+    border: 2px solid rgba(192, 192, 192, 0.414);
+    border-radius: 50%;
+    padding: 5px 7px;
+    box-sizing: border-box;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.deletion-icon {
+    border-radius: 50%;
+    padding-top: 5px;
+}
+
+.delete-location-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}

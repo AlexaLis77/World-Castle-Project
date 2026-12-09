@@ -1,0 +1,200 @@
+.locations-view {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    margin: 0 20px 0 20px;
+}
+
+.search-cont {
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(190, 224, 248);
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    border-radius: 5px;
+    padding: 10px;
+    gap: 10px;
+    position: sticky;
+    top: 20px;
+}
+
+.show-all-locations-btn,
+.search-btn,
+.load-more-btn {
+    background-color: white;
+    border: none;
+    padding: 7px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.05rem;
+
+    transition: 0.5s;
+}
+
+.show-all-locations-btn:hover,
+.search-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}
+
+.load-more-btn {
+    grid-column: 1 / -1;
+    align-self: flex-start;
+}
+
+.load-more-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.01);
+}
+
+.lets-search {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.15rem;
+    text-align: center;
+}
+
+.countries-options,
+.statuses-options {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 7px;
+}
+
+.filters-and-search {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.search-field-cont {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#search-field {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.426);
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+    min-width: 170px;
+}
+
+#search-field:focus {
+    outline: solid 2px skyblue;
+}
+
+.locations-sheet {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    align-self: start;
+}
+
+.location-card {
+    display: flex;
+    flex-direction: column;
+    height: 370px;
+    border-radius: 10px;
+    background-color: white;
+    gap: 2px;
+}
+
+.location-card hr {
+    margin: 2px auto;
+    border-top: 2px dashed skyblue;
+    width: 80%;
+}
+
+.location-photo {
+    height: 250px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.location-photo img {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.location-info {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.location-name {
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.4rem;
+}
+
+.details-btn {
+    background-color: rgb(190, 224, 248);
+    margin-bottom: 10px;
+    margin-top: 5px;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    transition: 0.5s;
+}
+
+.details-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}
+
+.no-locations {
+    grid-column: 1 / -1;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+
+    text-align: center;
+    margin: 5px 0;
+    padding: 4px;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 16px;
+}

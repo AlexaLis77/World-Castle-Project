@@ -1,0 +1,202 @@
+.created-locations-view {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(242, 249, 250);
+    border-radius: 10px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.created-locations-msg {
+    grid-column: 1 / -1;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+
+    text-align: center;
+    margin: 5px 0;
+    padding: 4px;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.create-location-welcome-msg {
+    background-color: rgb(242, 249, 250);
+    text-align: left;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-bottom: 2px solid rgb(190, 224, 248);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+    transition: 0.5s;
+}
+
+.create-location-welcome-msg:hover {
+    box-shadow: 0 7px 7px -5px rgba(128, 128, 128, 0.426);
+}
+
+.creation-forms-wrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: 0.2 ease-in-out;
+}
+
+.creation-forms-wrapper.open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.creation-forms-wrapper.open .location-creation-form {
+    overflow: visible;
+}
+
+.location-creation-form {
+    overflow: hidden;
+}
+
+.create-location {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgb(242, 249, 250);
+    padding: 10px;
+    border-radius: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1rem;
+}
+
+.form-sides {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    justify-content: space-around;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.location-name-cont,
+.location-country-cont,
+.location-status-cont,
+.year-built-cont,
+.location-description-cont,
+.add-title-photo-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.location-name-cont input,
+.location-country-cont input,
+.location-status-cont input,
+.year-built-cont input,
+.location-description-cont textarea {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.426);
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+}
+
+.location-name-cont input:focus,
+.location-country-cont input:focus,
+.location-status-cont input:focus,
+.year-built-cont input:focus,
+.location-description-cont textarea:focus {
+    outline: 1px solid skyblue;
+}
+
+.location-description-cont textarea {
+    min-height: 100px;
+    text-align: left;
+    resize: none;
+}
+
+.add-title-photo-cont input {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+}
+
+.add-title-photo-cont input::file-selector-button {
+    background-color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    transition: 0.5s;
+}
+
+.add-title-photo-cont input::file-selector-button:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+}
+
+.create-location-btn {
+    background-color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    transition: 0.5s;
+    min-width: 250px;
+}
+
+.create-location-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.01);
+}
+
+.created-locations-title {
+    background-color: rgb(242, 249, 250);
+    text-align: left;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    border-bottom: 2px solid rgb(190, 224, 248);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+}
+
+.locations-sheet{
+    margin-top: 10px;
+}

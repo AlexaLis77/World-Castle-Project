@@ -1,0 +1,30 @@
+@keyframes fadeInOut {
+    from {opacity: 0;}
+    5% {opacity: 1;}
+    95% {opacity: 1;}
+    to {opacity: 0;}
+}
+
+.pop-up-msg {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    opacity: 0;
+    animation: fadeInOut 5s ease-in-out;
+
+    position: fixed;
+    bottom: 2%;
+    left: 95%;
+    transform: translateX(-90%);
+
+    background-color: rgba(255, 255, 255, 0.773);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 1px 1px 10px rgba(128, 128, 128, 0.426);
+    max-width: 500px;
+    min-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+}

@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gabriela&display=swap');
+
+
+body {
+    background-color: rgb(207, 232, 248);
+}
+
+.main-layout-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100vh;
+}
+
+.nav-panel,
+.footer {
+    border: 2px solid rgb(207, 232, 248);
+    background-color: white;
+    margin: -2px 20px 0 20px;
+    padding: 10px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.footer {
+    border-radius: 10px 10px 0 0;
+    margin: 0 20px -2px 20px;
+    justify-content: space-around;
+    align-items: stretch;
+    padding: 10px;
+    margin-top: auto;
+}
+
+.footer-divider {
+    border-right: 2px solid rgb(207, 232, 248);
+}
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.mini-profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 5px;
+    min-width: 200px;
+}
+
+.nav-link {
+    min-width: 200px;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.support-link,
+.tel-link,
+.mail-link {
+    min-width: 150px;
+    padding: 5px;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.nav-link:hover,
+.log-out-btn:hover,
+.support-link:hover,
+.tel-link:hover,
+.mail-link:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.05);
+}
+
+.footer-image-cont {
+    background-image: url('../assets/footer_image.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 250px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+}
+
+.mini-profile-info {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.mini-profile-image img {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.mini-profile-name {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    padding: 5px;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    transition: 0.5s;
+    min-width: 50px;
+}
+
+.mini-profile-name:hover {
+    text-decoration: underline;
+}
+
+.log-out-btn {
+    width: fit-content;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    transition: 0.5s;
+    cursor: pointer;
+}

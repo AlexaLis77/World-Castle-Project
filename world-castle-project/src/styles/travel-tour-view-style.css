@@ -1,0 +1,696 @@
+.travel-tour-page {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(242, 249, 250);
+    border-radius: 10px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.travel-tour-welcome-msg {
+    background-color: rgb(242, 249, 250);
+    text-align: left;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-bottom: 2px solid rgb(190, 224, 248);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+    transition: 0.5s;
+}
+
+.travels-tours-title {
+    background-color: rgb(242, 249, 250);
+    padding: 5px;
+    font-size: 16px;
+    border-bottom: 2px solid rgb(190, 224, 248);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+}
+
+.travel-tour-welcome-msg:hover {
+    box-shadow: 0 7px 7px -5px rgba(128, 128, 128, 0.426);
+}
+
+.creation-forms-wrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: 0.2 ease-in-out;
+}
+
+.creation-forms-wrapper.open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.creation-forms-wrapper.open .creation-forms-inner-cont {
+    overflow: visible;
+}
+
+.creation-forms-inner-cont {
+    overflow: hidden;
+}
+
+.create-travel,
+.create-tour {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgb(242, 249, 250);
+    padding: 10px;
+    border-radius: 10px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1rem;
+}
+
+.form-sides {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    justify-content: space-around;
+}
+
+.right-form-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.template-select {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.template-cards {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.template-card {
+    border: 2px solid lightgray;
+    padding: 10px;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.template-card:hover {
+    border-color: skyblue;
+}
+
+.template-card.active {
+    border-color: skyblue;
+    background-color: #f4f8fe;
+}
+
+.photos-reqs,
+.price-reqs {
+    text-align: center;
+    margin: 5px 0;
+    padding: 4px;
+    background-color: rgb(190, 224, 248);
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.travel-title-cont,
+.travel-impressions-cont,
+.travel-date-cont,
+.travel-location-cont,
+.travel-photos-cont,
+.tour-title-cont,
+.tour-location-cont,
+.tour-price-cont,
+.tour-description-cont,
+.tour-photos-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.travel-title-cont input,
+.travel-impressions-cont textarea,
+.travel-date-cont input,
+.travel-location-cont input,
+.tour-title-cont input,
+.tour-location-cont input,
+.tour-price-cont input,
+.tour-description-cont textarea {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.426);
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+}
+
+.travel-title-cont input:focus,
+.travel-impressions-cont textarea:focus,
+.travel-date-cont input:focus,
+.travel-location-cont input:focus,
+.tour-title-cont input:focus,
+.tour-location-cont input:focus,
+.tour-price-cont input:focus,
+.tour-description-cont textarea:focus {
+    outline: 1px solid skyblue;
+}
+
+.travel-impressions-cont textarea,
+.tour-description-cont textarea {
+    min-height: 100px;
+    text-align: left;
+    resize: none;
+}
+
+.travel-location-select {
+    position: relative;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0 0 0 5px;
+    color: darkslateblue;
+    border-bottom: 2px solid rgb(190, 224, 248);
+}
+
+.location-dropdown {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.123);
+    z-index: 10;
+    overflow: hidden;
+}
+
+.travel-location-search-input {
+    width: 98%;
+    margin-bottom: 5px;
+}
+
+.location-options {
+    max-height: 200px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    color: black;
+}
+
+.location-options label {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.location-options label:hover {
+    color: darkslateblue;
+}
+
+
+.travel-photos-cont input,
+.tour-photos-cont input {
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.1 rem;
+}
+
+.create-travel-btn,
+.create-tour-btn,
+.travel-photos-cont input::file-selector-button,
+.tour-photos-cont input::file-selector-button {
+    background-color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 70px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    transition: 0.5s;
+}
+
+.create-tour-btn,
+.create-travel-btn {
+    min-width: 250px;
+}
+
+.create-travel-btn:hover,
+.create-tour-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transform: scale(1.01);
+}
+
+.travel-photos-cont input::file-selector-button:hover,
+.tour-photos-cont input::file-selector-button:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+}
+
+.tours-in-profile {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tour-cont {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 7px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.tour-photos {
+    display: flex;
+    flex-direction: row;
+    width: 170px;
+    flex-shrink: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    border-radius: 5px;
+    scrollbar-width: none;
+}
+
+.tour-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.tour-title {
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+}
+
+.tour-photos .photo-cont {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+}
+
+.tour-photos .photo-cont img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.tour-description {
+    text-align: justify;
+    margin-top: 5px;
+}
+
+.send-request-for-tour,
+.delete-tour-btn {
+    margin-top: auto;
+    background-color: rgb(190, 224, 248);
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    min-width: 250px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+
+    transition: 0.5s;
+}
+
+.send-request-for-tour:hover,
+.delete-tour-btn:hover {
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+}
+
+.travels {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    padding: 10px 0;
+}
+
+.album {
+    position: relative;
+    width: 100%;
+    height: 275px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    border-radius: 2px 8px 8px 2px;
+    box-shadow: 1px 1px 7px rgba(128, 128, 128, 0.426);
+    transition: 0.5s;
+    z-index: 1;
+    cursor: pointer;
+    overflow-wrap: break-word;
+}
+
+.album:hover {
+    box-shadow: 4px 4px 7px rgba(128, 128, 128, 0.582);
+    transform: scale(1.07) rotate(2deg);
+    z-index: 10;
+}
+
+.album-cover {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: darkslateblue;
+    border-radius: 2px 8px 8px 2px;
+    padding: 17px 17px 17px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.album-cover::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 2px 8px 8px 2px;
+    background: linear-gradient(to right,
+            rgba(255, 255, 255, 0.15) 0%,
+            rgba(0, 0, 0, 0.4) 4%,
+            rgba(255, 255, 255, 0.15) 6%,
+            rgba(0, 0, 0, 0) 12%);
+    z-index: 3;
+}
+
+.cover-photo-cont {
+    padding: 7px;
+    background-color: white;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(255, 255, 255, 0.2)
+}
+
+.cover-photo {
+    width: 150px;
+    height: 116px;
+    object-fit: cover;
+    display: block;
+    outline: 1px solid rgba(0, 0, 0, 0.101);
+    outline-offset: -1px;
+}
+
+.travel-title-cover {
+    color: white;
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    text-align: center;
+}
+
+.travel-date-cover {
+    color: white;
+}
+
+.album-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+@keyframes openBook {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.travel-cont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 960px;
+    min-height: 560px;
+    background: rgb(253, 251, 240);
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    animation: openBook 0.2s ease-in-out;
+}
+
+.left-page {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.right-page {
+    padding: 40px;
+    overflow: hidden;
+}
+
+.left-page {
+    border-right: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: inset -15px 0 25px -15px rgba(0, 0, 0, 0.15);
+}
+
+.right-page {
+    box-shadow: inset 15px 0 25px -15px rgba(0, 0, 0, 0.15);
+}
+
+.travel-title {
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+    font-size: 2rem;
+}
+
+.travel-date-cont {
+    margin: 5px 0;
+    display: flex;
+    flex-direction: row;
+}
+
+.travel-location {
+    text-align: center;
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+    font-size: 1.5rem;
+}
+
+.album-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.album-btn {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    border: none;
+    background: rgba(128, 128, 128, 0.419);
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    transition: 0.2s;
+}
+
+.album-btn img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.album-btn.close:hover,
+.album-btn.delete:hover {
+    transform: scale(1.1);
+}
+
+.left-page-photo,
+.right-page-photo-1,
+.right-page-photo-2 {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border: 8px solid white;
+    border-radius: 2px;
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06),
+        0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.travel-cont.template-1 .left-page-photo {
+    width: 400px;
+    height: 250px;
+    margin-top: 20px;
+    transform: rotate(4deg);
+
+}
+
+.travel-cont.template-1 .travel-impressions {
+    text-align: center;
+}
+
+.travel-cont.template-1 .right-page-photo-1 {
+    margin: 17px auto;
+    width: 100%;
+    transform: rotate(-4deg);
+}
+
+.travel-cont.template-2 .left-page-photo {
+    order: -1;
+    width: 400px;
+    height: 250px;
+    margin-bottom: 10px;
+}
+
+.travel-cont.template-2 .right-page-photo-1 {
+    float: right;
+    margin: 17px 10px;
+    transform: rotate(2deg)
+}
+
+.travel-cont.template-2 .right-page-photo-2 {
+    float: left;
+    clear: right;
+    margin: 10px 10px 10px 0;
+    transform: rotate(-2deg);
+
+}
+
+.request-creation-form-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.create-ready-tour-request-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.ready-tour-request-form-content {
+    width: 100%;
+    max-width: 500px;
+    background: rgb(242, 249, 250);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgb(190, 224, 248);
+    overflow: hidden;
+    animation: openBook 0.2s ease-in-out;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.ready-tour-location {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(242, 249, 250);
+    text-align: center;
+    border: none;
+    padding: 5px;
+    font-size: 14px;
+    border-bottom: 2px solid rgb(190, 224, 248);
+
+    font-family: "Gabriela", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: darkslateblue;
+}
+
+.no-tours,
+.no-travels {
+    grid-column: 1 / -1;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+
+    text-align: center;
+    margin: 5px 0;
+    padding: 4px;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 16px;
+}
